@@ -105,6 +105,9 @@ p, .q-body, .fb-body p { text-wrap: pretty; }
 /* ── The conditions note (screens 8, 9): larger text ───────────────────────────────────────────────────── */
 .conditions-card { font-size: 26px; line-height: 1.14; }
 .conditions-card li:last-child { padding: 5px 9px; min-height: 168px; box-sizing: border-box; }   /* the patch still reaches the painted bullet's last line (card y 478) */
+/* Calibri (2026-12-08): the first note is 3 lines, not 4, so its patch ended at card y 264 and the painted Hebrew third line
+   (to y 285) showed under it. 130px keeps the patch to y 295 as before; the second note then starts at 317 as before. */
+.conditions-card li:first-child { min-height: 130px; box-sizing: border-box; }
 
 /* ── Helps: no single word on a last line ──────────────────────────────────────────────────────────────
    Paragraphs of a help are balanced (the lines are made about equally long). Q5's help is one line: the panel starts
