@@ -15,8 +15,9 @@ p, .q-body, .fb-body p { text-wrap: pretty; }
 /* ── Help button (every question) ─────────────────────────────
    The Hebrew label עזרה (4 letters) is 36px bold in a round button of 162px (137px in the table rows). "مساعدة"
    at the same size was wider than the dark face and ran over its rim. Same weight, smaller size, one line. */
-.help-btn { font-size: 27px; white-space: nowrap; letter-spacing: 0; }
-.q-part .help-btn, [data-sid="q2"] .q-part .help-btn { font-size: 22px; }
+.help-btn { font-size: 36px; white-space: nowrap; letter-spacing: 0; }
+/* 2026-12-08 (Calibri): back to the Hebrew sizes where "مساعدة" fits the ring: 36px (Hebrew 36), table-row rings 28px (Hebrew 30-34 touched the rim). */
+.q-part .help-btn, [data-sid="q2"] .q-part .help-btn { font-size: 28px; }
 .applet-btn { white-space: nowrap; }
 
 /* ── The conditions card (screens 8 and 9) ─────────────────────
@@ -50,15 +51,16 @@ p, .q-body, .fb-body p { text-wrap: pretty; }
    sentence is four words: it wrapped to two lines that ran onto the chalk frame. The board keeps its size and
    place (on Q4 and Q5 it sits just left of the reminder box, so it cannot grow); the type is smaller and
    padded inside the frame, two balanced lines.                                                          */
-.btn-check { font-size: 29px; line-height: 1.2; padding: 0 30px 30px; text-wrap: balance; }
-.q-part .btn-check, [data-sid="q2"] .q-part .btn-check { font-size: 22px; line-height: 1.15; padding: 0 22px 22px; }
+.btn-check { font-size: 42px; line-height: 1.2; padding: 0 30px 30px; text-wrap: balance; }
+.q-part .btn-check, [data-sid="q2"] .q-part .btn-check { font-size: 30px; line-height: 1.15; padding: 0 22px 22px; }   /* Hebrew 42 / 30.2; two lines still fit the board with Calibri */
 
 /* ── Q1 final panel: clear of the third answer ─────────────────────────
    The Hebrew panel sets its text at 46px (title 54px): three short lines. The Arabic explanation is four lines at
    that size, so the panel grew up over "10 كم" (answers end at y 620). At 35px (title 50px) it starts below
    them. Final outcome only.                                                                              */
-#feedback-popup.fb-q1:not(.retry) .fb-body p { font-size: 35px; line-height: 1.2; }
-#feedback-popup.fb-q1:not(.retry) .fb-title { font-size: 50px; }
+/* 2026-12-08 (Calibri): back to the Hebrew sizes (46 / 54): the panel still starts below the last answer (y 648 > 620). */
+#feedback-popup.fb-q1:not(.retry) .fb-body p { font-size: 46px; line-height: 1.2; }
+#feedback-popup.fb-q1:not(.retry) .fb-title { font-size: 54px; }
 
 /* ── Q6 retry panel: below the answers ─────────────────────────────────
    The Arabic retry text takes two lines for the title and two for the hint, so the panel (top 588) covered the
@@ -91,7 +93,7 @@ p, .q-body, .fb-body p { text-wrap: pretty; }
 [data-sid="q1"] .q1-map .map-arrows { left: 42px; width: 866px; height: 100%; }
 [data-sid="q1"] .q1-drone { left: 828px; }
 [data-sid="q1"] .map-bottom { left: 522px; }
-[data-sid="q1"] .map-side { white-space: normal; font-size: 32px; line-height: 1.2; left: 6px; width: 160px; top: 160px; }
+[data-sid="q1"] .map-side { white-space: normal; font-size: 32px; line-height: 1.2; left: 20px; width: 150px; top: 160px; text-align: center; }
 
 /* Q1 second try: the retry panel sits under the map card, on the left, where there is room; the check button moves
    beside the answers (free space left of their text), so the panel does not cover it.                          */
@@ -129,6 +131,6 @@ p, .q-body, .fb-body p { text-wrap: pretty; }
 #feedback-popup.fb-q6:not(.retry) .fb-title { font-size: 46px; }
 #feedback-popup.fb-q6 .km-figure { margin-top: 2px; width: 540px; }
 #feedback-popup.fb-q6 .km-figure .figure-frame { width: 540px; height: 315px; }
-#feedback-popup.fb-q6 .km-figure .km { top: 138px; width: 70px; font-size: 17px; }
+#feedback-popup.fb-q6 .km-figure .km { top: 138px; width: 70px; font-size: 20px; }
 #feedback-popup.fb-q6 .km-figure .k1 { left: 20px; } #feedback-popup.fb-q6 .km-figure .k2 { left: 126px; } #feedback-popup.fb-q6 .km-figure .k3 { left: 232px; }
 #feedback-popup.fb-q6:not(.retry) { top: 200px; }

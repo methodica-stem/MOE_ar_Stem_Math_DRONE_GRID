@@ -9,7 +9,7 @@
        200, 300 -> Calibri Light      400, 500 -> Calibri      600, 700, 800 -> Calibri Bold
    Fallbacks inside each src, in order: Carlito (the metric-compatible Calibri clone on Linux / Chrome OS), then Arial.
    Calibri is not shipped with the lesson (licence); it comes from the learner's system.
-   (Until 2026-12-08 this file declared Almarai; assets/fonts/Almarai-*.woff2 are no longer referenced.)
+   (Until 2026-12-08 this file declared Almarai; its woff2 files were removed from assets/fonts/ the same day, they stay in the git history.)
    ============================================================ */
 
 @font-face {
